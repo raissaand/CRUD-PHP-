@@ -1,0 +1,43 @@
+
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to undefined function mysqli_init()</p>
+<p>Filename: C:\Users\raiss\OneDrive\Desktop\modelo\system\database\drivers\mysqli\mysqli_driver.php</p>
+<p>Line Number: 135</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: C:\Users\raiss\OneDrive\Desktop\modelo\application\controllers\Atividades.php<br />
+			Line: 5<br />
+			Function: __construct			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: C:\Users\raiss\OneDrive\Desktop\modelo\index.php<br />
+			Line: 316<br />
+			Function: require_once			</p>
+		
+	
+
+</div>
